@@ -1,0 +1,6 @@
+1. Supabase projesi oluşturun, SQL Editor'da setup.sql çalıştırın.
+2. Projeyi Git deposu üzerinden Netlify'a bağlayın (Functions içeren proje için yalnızca HTML Drop kullanmayın).
+3. Netlify sunucu ortam değişkenleri: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, ADMIN_PASSWORD (uzun benzersiz şifre), PRICE_API_URL ve gerekiyorsa PRICE_API_TOKEN.
+4. Yetkili Harem veri sağlayıcısının JSON biçimi doğrulanmalıdır. Mevcut adaptör şu biçimi bekler: {"has":{"alis":5997,"satis":6050},"gram":{"alis":6000,"satis":6100},"ata":{"alis":42000,"satis":43000},"ceyrek":{"alis":10000,"satis":10500}}. Bunlar örnek fiyatlardır. Sağlayıcının gerçek biçimi farklıysa prices.mjs uyarlanmalıdır. API adresi veya erişim anahtarı dahil değildir.
+5. /admin.html yönetim paneli, / LED ekran, /?demo=1 örnek tasarım testi. Demo gerçek fiyat değildir.
+6. HD Player'a yayınlanan ana adresi girin. Canlı bağlantıyı, 5 saniyelik sorgu iznini ve cihaz uyumunu test edin. Veri hatasında son fiyat korunur ve uyarı gösterilir.
